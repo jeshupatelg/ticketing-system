@@ -219,3 +219,5 @@ All endpoints are prefixed by `${HOST_PREFIX}` (default `/ticketing`).
 - `GET /api/photos`: List available avatars & badges
 - `POST /api/photos/upload`: Upload custom photo (available to all users & projects)
 - `GET /api/metrics`: Dashboard system metrics
+
+### TODOs
